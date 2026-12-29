@@ -12,10 +12,10 @@
 
 - title: Projects
   children:
-    - title: Documentation plan
-      url: /projects/documentation-plan/
     - title: Using AI to reimagine your IA
       url: /projects/using-ai-to-reimagine-your-ia/
+    - title: Documentation plan
+      url: /projects/documentation-plan/
 
 - title: Writing samples
   children:
