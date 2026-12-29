@@ -6,7 +6,7 @@ permalink: /writing-samples/add-a-markdown-file-to-a-github-repository/
 
 # Add a Markdown file to a GitHub repository
 
-Markdown is a lightweight markup language that works well for [docs-as-code](https://docs.google.com/document/u/0/d/11_-3KGdzb1rm6viVDQnLqlYNArSOvAL9RYFoaQwlUhY/edit) workflows. You can use a GitHub repository to store your Markdown files (`.md`), then use git and Github for version control. This enables you to work simultaneously with other writers, while ensuring that you are not overwriting each other’s content. 
+Markdown is a lightweight markup language that works well for [docs-as-code](https://docs.google.com/document/u/0/d/11_-3KGdzb1rm6viVDQnLqlYNArSOvAL9RYFoaQwlUhY/edit) workflows. You can use a GitHub repository to store your Markdown files (`.md`), then use Git and Github for version control. This enables you to work simultaneously with other writers, while ensuring that you are not overwriting each other’s content. 
 
 View this article to learn how to add your Markdown file to a GitHub repository. 
 
@@ -51,7 +51,7 @@ A message appears in your terminal to indicate when cloning is complete.
 
 ## Step 2. Create a branch to add your Markdown file 
 
-Now that your GitHub repository is cloned, you can add your Markdown file to the repository using git. Complete the following steps:
+Now that your GitHub repository is cloned, you can add your Markdown file to the repository using Git. Complete the following steps:
 
 1. Open your preferred terminal.
 2. Change the directory to the location of your cloned repository:
@@ -86,15 +86,15 @@ Now that your GitHub repository is cloned, you can add your Markdown file to the
 
 6. Open your IDE and switch to your local branch. For example, see [Switch between branches](https://code.visualstudio.com/docs/sourcecontrol/branches-worktrees#_switch-between-branches) if you’re using Visual Studio Code.
 7. Drag and drop your Markdown file to your `/docs` folder. 
-8. Return to your terminal and add the changes to your local branch:
+8. Return to your terminal and stage your Markdown file for the next commit:
    
    ```
-   git add .
+   git add docs/FILE_NAME.md
    ```
   
-   **Note:** No messages appear in the command line interface after you press **Enter**.
+   **Note:** Replace `FILE_NAME` with the name of your Markdown file. For example: `git add docs/articlex.md`. No message appears in the terminal if the command succeeds. To confirm that your file is staged, run `git status`.
 
-9. Add a description to the change you’re about to make:
+9. Commit the staged file with a message that describes your change:
 
    ```
    git commit -m "COMMIT_MESSAGE"
@@ -115,7 +115,7 @@ Your changes are pushed to the remote branch and a GitHub link appears in your t
 
 Now that you created the remote branch, you must create a pull request for your teammates to review the changes. After your pull request is approved, you can merge your branch into the `main` branch. Complete the following steps in GitHub: 
 
-1. Copy the URL that appears in your terminal and paste it in your web browser. This is your pull request in GitHub.
+1. Copy the GitHub URL that appears in your terminal and paste it in your web browser.
 2. Click **Create Pull Request**.
 3. (Optional) Click the following tabs to view more about the pull request:
     * **Commits**—See which changes are being merged in this branch.
