@@ -106,7 +106,7 @@ The IRO team is responsible for maintaining the IRO documentation in Backstage.
 
 ## Proposal
 
-This proposal has several required phases, beginning with creating an Incident Commander (IC) 1-pager and ending with a process to maintain IRO documentation.
+This proposal has several required phases, beginning with creating an Incident Commander (IC) one-pager and ending with a process to maintain IRO documentation.
 
 <table>
   <tr>
@@ -144,7 +144,7 @@ This proposal has several required phases, beginning with creating an Incident C
    </td>
   </tr>
   <tr>
-   <td>Publish IC 1-pager (in Confluence and Backstage) 
+   <td>Publish IC one-pager (in Confluence and Backstage) 
    </td>
    <td>Technical Writer
    </td>
@@ -154,7 +154,7 @@ This proposal has several required phases, beginning with creating an Incident C
    </td>
   </tr>
   <tr>
-   <td>Collect and implement feedback for IC 1-pager 
+   <td>Collect and implement feedback for IC one-pager 
    </td>
    <td>Technical Writer
    </td>

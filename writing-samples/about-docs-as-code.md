@@ -8,7 +8,7 @@ permalink: /writing-samples/about-docs-as-code/
 
 Docs as Code refers to a documentation workflow that applies the same development practices, standards, and review processes that software engineers use when working with code. The docs-as-code workflow is common because it provides a frictionless way for many different roles (such as software engineers, technical writers, or product managers) to contribute to a set of documentation in a repository.
 
-The benefits of this workflow includes the following:
+The benefits of this workflow include the following:
 
 * Work with the same tools you use to write and manage code.
 * Keep documentation in sync with the code.
