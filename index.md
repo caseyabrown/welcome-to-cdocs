@@ -3,13 +3,11 @@ layout: page
 title: Casey Brown
 ---
 
-# Welcome to Casey's little internet world
-
-I'm Casey Brown, a Staff Technical Writer who enjoys making complex systems easier to understand through writing. I created this site so that I can share some of my writing samples. Have a look around and feel free to get in contact with me if you have any questions!
+I'm Casey Brown 👋👋👋 a Staff Technical Writer who enjoys making complex systems easier to understand through writing. I created this site so that I can share some of my experience and writing samples. Have a look around and feel free to get in contact with me if you have any questions!
 
 ## Selected projects
 
-Explore examples of my work, including:
+Explore some of my work:
 
 - Blog posts
 - Writing samples
