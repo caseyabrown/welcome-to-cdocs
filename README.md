@@ -15,6 +15,7 @@ The site is built with [Jekyll](https://jekyllrb.com/) and hosted on [GitHub Pag
 ├── _data/
 │   └── navigation.yml        # Top navigation drop-down menus and their links
 ├── _includes/
+│   ├── analytics.html        # Replaces the theme's analytics; loads GoatCounter
 │   └── navbar.html           # Replaces the theme's navbar; builds menus from navigation.yml
 ├── assets/
 │   └── css/style.scss        # Custom styles applied on top of the theme
@@ -137,6 +138,12 @@ To run it locally, [install Vale](https://vale.sh/docs/install) and run:
 ```sh
 vale .
 ```
+
+## Analytics
+
+[GoatCounter](https://www.goatcounter.com/) counts visits to the published site without cookies. The `goatcounter_code` setting in `_config.yml` holds the site code, and the dashboard is at https://caseybrown.goatcounter.com. Local previews aren't counted.
+
+To leave out your own visits, open https://caseybrown.world/#toggle-goatcounter once in each browser you use. Open it again to turn counting back on.
 
 ## Publishing
 

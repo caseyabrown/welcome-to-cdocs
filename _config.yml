@@ -9,6 +9,9 @@ baseurl: ""
 # Theme
 remote_theme: yousinix/portfolYOU
 
+# Analytics (GoatCounter site code). No code, no tracking.
+goatcounter_code: "caseybrown"
+
 # Plugins
 plugins:
   - jekyll-remote-theme
