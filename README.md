@@ -15,6 +15,7 @@ The site is built with [Jekyll](https://jekyllrb.com/) and hosted on [GitHub Pag
 ├── _data/
 │   └── navigation.yml        # Top navigation drop-down menus and their links
 ├── _includes/
+│   ├── footer.html           # Replaces the theme's footer; leaves out the theme credit
 │   └── navbar.html           # Replaces the theme's navbar; builds menus from navigation.yml
 ├── assets/
 │   └── css/style.scss        # Custom styles applied on top of the theme

@@ -148,7 +148,7 @@ a {
   }
 }
 
-/* ---------- About page: intro with headshot ---------- */
+/* ---------- Home page: selected works with headshot ---------- */
 
 .profile-intro {
   display: flex;
@@ -162,6 +162,7 @@ a {
 
   .profile-intro-photo {
     flex: 0 0 auto;
+    margin-right: clamp(6rem, 17.5vw, 14rem);
   }
 
   .headshot {
@@ -184,6 +185,7 @@ a {
 
     .profile-intro-photo {
       align-self: center;
+      margin-right: 0;
     }
 
     .headshot {

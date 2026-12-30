@@ -2,6 +2,10 @@
 title: "Technical Writing Portfolio"
 description: "Technical writing, documentation strategy, and information architecture."
 
+# Author (shown in the footer)
+author:
+  name: "Casey Brown"
+
 # Website URL
 url: "https://caseybrown.world"
 baseurl: ""
