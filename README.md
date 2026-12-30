@@ -140,7 +140,7 @@ vale .
 
 ## Analytics
 
-[Google Analytics](https://analytics.google.com/) counts visits to the published site. The theme adds the tracking script, and the `analytics` settings in `_config.yml` turn it on and hold the measurement ID. Local previews aren't counted.
+[Google Analytics](https://analytics.google.com/) counts visits to the published site. The theme adds the tracking script, and the `analytics` settings in `_config.yml` turn it on and hold the measurement ID. Local previews and my internal IP address isn't counted.
 
 ## Publishing
 
