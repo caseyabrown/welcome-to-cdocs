@@ -10,12 +10,10 @@
       url: https://www.linkedin.com/in/caseyangelinabrown/
       external: true
 
-- title: Projects
+- title: Blog posts
   children:
     - title: Using AI to reimagine your IA
-      url: /projects/using-ai-to-reimagine-your-ia/
-    - title: Documentation plan
-      url: /projects/documentation-plan/
+      url: /blog-posts/using-ai-to-reimagine-your-ia/
 
 - title: Writing samples
   children:
@@ -23,3 +21,8 @@
       url: /writing-samples/about-docs-as-code/
     - title: Add a Markdown file to a GitHub repository
       url: /writing-samples/add-a-markdown-file-to-a-github-repository/
+
+- title: Projects
+  children:
+    - title: Documentation plan
+      url: /projects/documentation-plan/

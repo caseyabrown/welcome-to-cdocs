@@ -10,7 +10,7 @@ permalink: /about/
 
 <div class="profile-intro-text" markdown="1">
 
-I'm a staff technical writer with 14 years of experience building developer documentation, API references, and scalable knowledge systems for engineering organizations at Squarespace, Attentive, Vistar Media, AppDirect, and Google.
+Based in California, I'm a staff technical writer with 14 years of experience building developer documentation, API references, and scalable knowledge systems for engineering organizations at Squarespace, Attentive, Vistar Media, AppDirect, and Google.
 
 I set documentation standards, coach engineering teams, and own docs-as-code platforms. Lately, I've been building AI-powered content workflows with tools like Claude, Codex, and Cursor, using Model Context Protocol (MCP) integrations to connect them to other systems.
 
