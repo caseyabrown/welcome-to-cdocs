@@ -9,6 +9,12 @@ baseurl: ""
 # Theme
 remote_theme: yousinix/portfolYOU
 
+# Google Analytics (the measurement ID starts with G-)
+analytics:
+  enabled: true
+  google:
+    tracking_id: "G-79E09CSW2V"
+
 # Plugins
 plugins:
   - jekyll-remote-theme

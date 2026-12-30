@@ -138,6 +138,10 @@ To run it locally, [install Vale](https://vale.sh/docs/install) and run:
 vale .
 ```
 
+## Analytics
+
+[Google Analytics](https://analytics.google.com/) counts visits to the published site. The theme adds the tracking script, and the `analytics` settings in `_config.yml` turn it on and hold the measurement ID. Local previews aren't counted.
+
 ## Publishing
 
 GitHub Pages builds and publishes the site from the `main` branch. Changes go live a few minutes after they're merged.
