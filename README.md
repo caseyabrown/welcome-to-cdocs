@@ -23,7 +23,8 @@ The site is built with [Jekyll](https://jekyllrb.com/) and hosted on [GitHub Pag
 ├── index.md                  # Home page
 ├── pages/
 │   └── about.md              # About me page (/about/)
-├── projects/                 # Portfolio projects (documentation plan, IA project)
+├── blog-posts/               # Blog posts (using AI to reimagine your IA)
+├── projects/                 # Portfolio projects (documentation plan)
 ├── writing-samples/          # Writing samples (docs-as-code articles)
 ├── docs/                     # Placeholder for future docs projects
 ├── styles/                   # Vale style packages: Google, proselint, alex, Readability
@@ -127,6 +128,32 @@ When you save a file, Jekyll rebuilds the site and the browser reloads on its ow
    ```
 
    A plain relative path such as `images/my-image.png` resolves against the page's own URL and breaks.
+
+## Move a page and redirect its old URL
+
+A page's URL comes from its `permalink`, not from the folder it's in. If you move a file without updating the `permalink`, the page stays at its old URL and links to the new one return a 404.
+
+1. Move the Markdown file to its new folder.
+
+2. In the page's front matter, change `permalink` to the new URL and list the old URL under `redirect_from`:
+
+   ```yaml
+   ---
+   layout: page
+   title: Using AI to reimagine your IA
+   permalink: /blog-posts/using-ai-to-reimagine-your-ia/
+   redirect_from:
+     - /projects/using-ai-to-reimagine-your-ia/
+   ---
+   ```
+
+   If the page moves again, add each old URL to the list.
+
+3. Update links to the page, including its `url` in `_data/navigation.yml`.
+
+4. Preview the site locally and check that the new URL loads. Then check the built redirect page, such as `_site/projects/using-ai-to-reimagine-your-ia/index.html`, to confirm that it points to the new URL.
+
+The `jekyll-redirect-from` plugin, turned on in `_config.yml`, creates a small page at each old URL that sends visitors to the new one.
 
 ## Style checks
 
